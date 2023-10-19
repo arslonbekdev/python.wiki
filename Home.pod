@@ -1,0 +1,5 @@
+Welcome to the python wiki!
+Hello 
+I am Arslonbek Arapov , I wish good luck to everyone ,
+print("Hello World")
+
